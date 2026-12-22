@@ -1,4 +1,4 @@
-# SurveyZero for Claude Code
+# SurveyZero
 
 Design, preview, publish and summarize surveys in your SurveyZero workspace from Claude.
 
@@ -9,8 +9,10 @@ Design, preview, publish and summarize surveys in your SurveyZero workspace from
 
 ## Setup
 
-1. Install the plugin.
-2. Run `/mcp`, select `surveyzero`, and sign in with your SurveyZero account. Choose the permissions to grant.
+Install the plugin, then sign in to SurveyZero and choose the permissions to grant.
+
+- **Claude (web, desktop, mobile):** connect the `surveyzero` connector that comes with the plugin and sign in.
+- **Claude Code:** run `/mcp`, select `surveyzero`, and sign in.
 
 A SurveyZero account is required.
 

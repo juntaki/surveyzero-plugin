@@ -1,5 +1,6 @@
 {
   "name": "surveyzero",
+  "displayName": "SurveyZero",
   "version": "0.1.0",
   "description": "Design, preview, publish and summarize surveys with SurveyZero through its remote MCP server.",
   "author": { "name": "Jumpei Takiyasu", "url": "https://surveyzero.app/mcp/" },
