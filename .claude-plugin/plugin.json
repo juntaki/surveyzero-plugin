@@ -1,0 +1,14 @@
+{
+  "name": "surveyzero",
+  "version": "0.1.0",
+  "description": "Design, preview, publish and summarize surveys with SurveyZero through its remote MCP server.",
+  "author": { "name": "Jumpei Takiyasu", "url": "https://surveyzero.app/mcp/" },
+  "homepage": "https://surveyzero.app/mcp/",
+  "keywords": ["survey", "questionnaire", "forms", "mcp"],
+  "license": "MIT",
+  "repository": "https://github.com/juntaki/surveyzero-plugin",
+  "documentationUrl": "https://surveyzero.app/mcp/",
+  "supportUrl": "https://surveyzero.app/contact/",
+  "privacyPolicyUrl": "https://surveyzero.app/en/legal/privacy/",
+  "termsOfServiceUrl": "https://surveyzero.app/en/legal/terms/"
+}

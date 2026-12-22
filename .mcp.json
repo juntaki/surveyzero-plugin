@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "surveyzero": { "type": "http", "url": "https://api.surveyzero.app/mcp" }
+  }
+}
